@@ -1,9 +1,13 @@
-# Table of Contents
 
 
 # [Use Calculator Application](#Use-Calculator-Application)
 
-1. [point 1 :](Find-and-open-Calculator-application)   
+# Table of Contents
+1. [Find and open Calculator application](#Find-and-open-Calculator-application) 
+2. [Tap icon to choose your calculation type](#Tap-icon-to-choose-your-calculation-type)
+
+
+## 1. Find and open Calculator application   
 
 1.1	Tap the MainScreen button (icon).   
 
@@ -20,7 +24,7 @@
 | History | aa | Get calculation history |
 
 
-## 2.	Tap icon to choose your calculation type.
+## 2. Tap icon to choose your calculation type
 
 ## 3.	Use keyboard to make your calculation.
 
