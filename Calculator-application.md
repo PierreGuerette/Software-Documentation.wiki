@@ -16,13 +16,9 @@
 | History | aa | Get calculation history |
 
 
-   
-
- 
-
-
-
 ## 2.	Tap icon to choose your calculation type.
 
 ## 3.	Use keyboard to make your calculation.
 
+
+If you have any question please send me an email at this address : [pierre.p.guerette@gmail.com](pierre.p.guerette@gmail.com)
