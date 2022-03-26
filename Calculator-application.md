@@ -1,6 +1,10 @@
-# Use Calculator Application
+# Table of Contents
 
-## 1.	Find and open Calculator application.
+
+# [Use Calculator Application](#Use-Calculator-Application)
+
+1. [point 1 :](Find-and-open-Calculator-application)   
+
 1.1	Tap the MainScreen button (icon).   
 
 1.2	Swipe screens until you see Calculator's icon (![Calculator icon](https://github.com/PierreGuerette/Software-Documentation/blob/main/Calculator%20icon.jpg)).  
