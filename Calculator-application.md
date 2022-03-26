@@ -7,15 +7,18 @@
 
 1.3	Tap Calculator's icon.
 
-Note : Calculator application offers four types of calculation  
+**Note**: Calculator application offers four calculation types : 
+| Calculation Type | Description |
+--- | --- |
+| Standard | Additions, substractions, multiplications, divisions and percentage. |
+| Scientific | Sinus, cosinus, square roots and so on. |
+| Unit Convertion| For example : pounds/kilos, inches/centimeters, etc. |
+| History | Get calculation history |
+   
 
- 	- (icon) : normal calculation : additions, substractions, multiplications, divisions and percentage.  
+ 
 
-	- (icon) : scientific calculations : sinus, cosinus, square roots and so on.  
 
-	- (icon) : unit convertions (example : pounds vs kilos. Inches vs centimeters, etc.).  
-
-	- (icon) : get calculation history.
 
 ## 2.	Tap icon to choose your calculation type.
 
