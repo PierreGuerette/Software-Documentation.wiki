@@ -14,7 +14,7 @@
 | Scientific | Sinus, cosinus, square roots and so on. |
 | Unit Convertion| For example : pounds/kilos, inches/centimeters, etc. |
 | History | Get calculation history |
-
+![image](https://github.com/PierreGuerette/Software-Documentation/blob/main/Scientific%20mode.jpg)
 
    
 
