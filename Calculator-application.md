@@ -21,4 +21,4 @@
 ## 3.	Use keyboard to make your calculation.
 
 
-If you have any question please send me an email at this address : [pierre.p.guerette@gmail.com](pierre.p.guerette@gmail.com)
+If you have any question please send me an email at this address : [pierre.p.guerette@gmail.com](mailto:pierre.p.guerette@gmail.com)
