@@ -8,13 +8,13 @@
 1.3	Tap Calculator's icon.
 
 **Note**: Calculator application offers four calculation types : 
-| Calculation Type | Description |
---- | --- |
-| Standard | Additions, substractions, multiplications, divisions and percentage. |
-| Scientific | Sinus, cosinus, square roots and so on. |
-| Unit Convertion| For example : pounds/kilos, inches/centimeters, etc. |
-| History | Get calculation history |
-![image](https://github.com/PierreGuerette/Software-Documentation/blob/main/Scientific%20mode.jpg)
+| Calculation Type | Icon |Description |
+--- | --- | ---|
+| Standard | aa | Additions, substractions, multiplications, divisions and percentage. |
+| Scientific | ![image](https://github.com/PierreGuerette/Software-Documentation/blob/main/Scientific%20mode.jpg) | Sinus, cosinus, square roots and so on. |
+| Unit Convertion| aa | For example : pounds/kilos, inches/centimeters, etc. |
+| History | aa | Get calculation history |
+
 
    
 
