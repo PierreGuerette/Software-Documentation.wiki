@@ -14,6 +14,8 @@
 | Scientific | Sinus, cosinus, square roots and so on. |
 | Unit Convertion| For example : pounds/kilos, inches/centimeters, etc. |
 | History | Get calculation history |
+
+
    
 
  
