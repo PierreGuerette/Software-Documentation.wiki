@@ -1,8 +1,14 @@
-
+# Table of Contents
+1. [Find and open Calculator application](#Find-and-open-Calculator-application) 
+2. [Tap icon to choose your calculation type](#Tap-icon-to-choose-your-calculation-type)
+3. [Tap Calculator's icon](#Tap-Calculator's-icon)  
+     
+    
+    
 
 # [Use Calculator Application](#Use-Calculator-Application)
 
-# Table of Contents
+
 1. [Find and open Calculator application](#Find-and-open-Calculator-application) 
 2. [Tap icon to choose your calculation type](#Tap-icon-to-choose-your-calculation-type)
 
